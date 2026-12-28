@@ -1,0 +1,856 @@
+{
+ "class_name": "Medical_Sequence",
+ "source": "Drive folder combo vids/medical/Medical_Sequence (file names list the actions in order)",
+ "videos": [
+  {
+   "video": "medical_001_A043_A045_A048.mp4",
+   "actions": [
+    "A43",
+    "A45",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_002_A049_A044_A046.mp4",
+   "actions": [
+    "A49",
+    "A44",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_003_A046_A048_A047.mp4",
+   "actions": [
+    "A46",
+    "A48",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_004_A047_A043_A044.mp4",
+   "actions": [
+    "A47",
+    "A43",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_005_A046_A041_A048.mp4",
+   "actions": [
+    "A46",
+    "A41",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_006_A043_A041_A042.mp4",
+   "actions": [
+    "A43",
+    "A41",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_007_A047_A043_A041.mp4",
+   "actions": [
+    "A47",
+    "A43",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_008_A043_A049_A047.mp4",
+   "actions": [
+    "A43",
+    "A49",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_009_A048_A046_A045.mp4",
+   "actions": [
+    "A48",
+    "A46",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_010_A048_A041_A043.mp4",
+   "actions": [
+    "A48",
+    "A41",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_011_A048_A041_A047.mp4",
+   "actions": [
+    "A48",
+    "A41",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_012_A041_A046_A042.mp4",
+   "actions": [
+    "A41",
+    "A46",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_013_A043_A041_A048.mp4",
+   "actions": [
+    "A43",
+    "A41",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_014_A048_A045_A041.mp4",
+   "actions": [
+    "A48",
+    "A45",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_015_A041_A044_A045.mp4",
+   "actions": [
+    "A41",
+    "A44",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_016_A048_A043_A049.mp4",
+   "actions": [
+    "A48",
+    "A43",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_017_A043_A049_A041.mp4",
+   "actions": [
+    "A43",
+    "A49",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_018_A044_A047_A043.mp4",
+   "actions": [
+    "A44",
+    "A47",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_019_A043_A045_A047.mp4",
+   "actions": [
+    "A43",
+    "A45",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_020_A041_A046_A048.mp4",
+   "actions": [
+    "A41",
+    "A46",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_021_A042_A049_A045.mp4",
+   "actions": [
+    "A42",
+    "A49",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_022_A049_A043_A047.mp4",
+   "actions": [
+    "A49",
+    "A43",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_023_A049_A045_A048.mp4",
+   "actions": [
+    "A49",
+    "A45",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_024_A046_A042_A045.mp4",
+   "actions": [
+    "A46",
+    "A42",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_025_A049_A041_A042.mp4",
+   "actions": [
+    "A49",
+    "A41",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_026_A047_A045_A044.mp4",
+   "actions": [
+    "A47",
+    "A45",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_027_A046_A049_A048.mp4",
+   "actions": [
+    "A46",
+    "A49",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_028_A045_A046_A044.mp4",
+   "actions": [
+    "A45",
+    "A46",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_029_A044_A046_A049.mp4",
+   "actions": [
+    "A44",
+    "A46",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_030_A049_A041_A046.mp4",
+   "actions": [
+    "A49",
+    "A41",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_031_A049_A043_A048.mp4",
+   "actions": [
+    "A49",
+    "A43",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_032_A046_A049_A041.mp4",
+   "actions": [
+    "A46",
+    "A49",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_033_A045_A042_A046.mp4",
+   "actions": [
+    "A45",
+    "A42",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_034_A042_A044_A046.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_035_A043_A045_A044.mp4",
+   "actions": [
+    "A43",
+    "A45",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_036_A042_A044_A043.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_037_A043_A044_A041.mp4",
+   "actions": [
+    "A43",
+    "A44",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_038_A047_A048_A044.mp4",
+   "actions": [
+    "A47",
+    "A48",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_039_A046_A042_A041.mp4",
+   "actions": [
+    "A46",
+    "A42",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_040_A045_A049_A043.mp4",
+   "actions": [
+    "A45",
+    "A49",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_041_A043_A045_A042.mp4",
+   "actions": [
+    "A43",
+    "A45",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_042_A047_A048_A045.mp4",
+   "actions": [
+    "A47",
+    "A48",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_043_A046_A043_A048.mp4",
+   "actions": [
+    "A46",
+    "A43",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_044_A044_A049_A043.mp4",
+   "actions": [
+    "A44",
+    "A49",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_045_A049_A042_A046.mp4",
+   "actions": [
+    "A49",
+    "A42",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_046_A046_A043_A047.mp4",
+   "actions": [
+    "A46",
+    "A43",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_047_A044_A047_A042.mp4",
+   "actions": [
+    "A44",
+    "A47",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_048_A044_A043_A046.mp4",
+   "actions": [
+    "A44",
+    "A43",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_049_A042_A044_A041.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_050_A045_A047_A042.mp4",
+   "actions": [
+    "A45",
+    "A47",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_051_A047_A041_A042_A049.mp4",
+   "actions": [
+    "A47",
+    "A41",
+    "A42",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_052_A042_A041_A049_A043.mp4",
+   "actions": [
+    "A42",
+    "A41",
+    "A49",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_053_A041_A046_A047_A042.mp4",
+   "actions": [
+    "A41",
+    "A46",
+    "A47",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_054_A042_A044_A047_A049.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A47",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_055_A042_A048_A049_A044.mp4",
+   "actions": [
+    "A42",
+    "A48",
+    "A49",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_056_A048_A046_A042_A044.mp4",
+   "actions": [
+    "A48",
+    "A46",
+    "A42",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_057_A042_A049_A046_A043.mp4",
+   "actions": [
+    "A42",
+    "A49",
+    "A46",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_058_A049_A043_A044_A046.mp4",
+   "actions": [
+    "A49",
+    "A43",
+    "A44",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_059_A046_A042_A043_A044.mp4",
+   "actions": [
+    "A46",
+    "A42",
+    "A43",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_060_A048_A043_A042_A041.mp4",
+   "actions": [
+    "A48",
+    "A43",
+    "A42",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_061_A041_A048_A043_A045.mp4",
+   "actions": [
+    "A41",
+    "A48",
+    "A43",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_062_A045_A047_A044_A048.mp4",
+   "actions": [
+    "A45",
+    "A47",
+    "A44",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_063_A045_A047_A042_A046.mp4",
+   "actions": [
+    "A45",
+    "A47",
+    "A42",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_064_A048_A043_A041_A047.mp4",
+   "actions": [
+    "A48",
+    "A43",
+    "A41",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_065_A046_A047_A045_A044.mp4",
+   "actions": [
+    "A46",
+    "A47",
+    "A45",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_066_A047_A044_A046_A042.mp4",
+   "actions": [
+    "A47",
+    "A44",
+    "A46",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_067_A044_A041_A046_A047.mp4",
+   "actions": [
+    "A44",
+    "A41",
+    "A46",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_068_A047_A046_A049_A045.mp4",
+   "actions": [
+    "A47",
+    "A46",
+    "A49",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_069_A041_A043_A042_A049.mp4",
+   "actions": [
+    "A41",
+    "A43",
+    "A42",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_070_A049_A043_A044_A045.mp4",
+   "actions": [
+    "A49",
+    "A43",
+    "A44",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_071_A049_A047_A043_A041.mp4",
+   "actions": [
+    "A49",
+    "A47",
+    "A43",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_072_A042_A045_A043_A044.mp4",
+   "actions": [
+    "A42",
+    "A45",
+    "A43",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_073_A049_A043_A045_A044.mp4",
+   "actions": [
+    "A49",
+    "A43",
+    "A45",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_074_A047_A045_A043_A046.mp4",
+   "actions": [
+    "A47",
+    "A45",
+    "A43",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_075_A044_A043_A041_A042.mp4",
+   "actions": [
+    "A44",
+    "A43",
+    "A41",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_076_A048_A047_A044_A045.mp4",
+   "actions": [
+    "A48",
+    "A47",
+    "A44",
+    "A45"
+   ]
+  },
+  {
+   "video": "medical_077_A045_A042_A043_A044.mp4",
+   "actions": [
+    "A45",
+    "A42",
+    "A43",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_078_A042_A044_A049_A041.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A49",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_079_A044_A046_A047_A043.mp4",
+   "actions": [
+    "A44",
+    "A46",
+    "A47",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_080_A046_A043_A044_A048.mp4",
+   "actions": [
+    "A46",
+    "A43",
+    "A44",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_081_A042_A049_A044_A048.mp4",
+   "actions": [
+    "A42",
+    "A49",
+    "A44",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_082_A046_A045_A042_A048.mp4",
+   "actions": [
+    "A46",
+    "A45",
+    "A42",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_083_A041_A042_A045_A044.mp4",
+   "actions": [
+    "A41",
+    "A42",
+    "A45",
+    "A44"
+   ]
+  },
+  {
+   "video": "medical_084_A049_A047_A043_A048.mp4",
+   "actions": [
+    "A49",
+    "A47",
+    "A43",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_085_A049_A047_A042_A043.mp4",
+   "actions": [
+    "A49",
+    "A47",
+    "A42",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_086_A044_A042_A047_A048.mp4",
+   "actions": [
+    "A44",
+    "A42",
+    "A47",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_087_A047_A041_A048_A046.mp4",
+   "actions": [
+    "A47",
+    "A41",
+    "A48",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_088_A043_A042_A045_A049.mp4",
+   "actions": [
+    "A43",
+    "A42",
+    "A45",
+    "A49"
+   ]
+  },
+  {
+   "video": "medical_089_A047_A042_A045_A046.mp4",
+   "actions": [
+    "A47",
+    "A42",
+    "A45",
+    "A46"
+   ]
+  },
+  {
+   "video": "medical_090_A042_A044_A045_A047.mp4",
+   "actions": [
+    "A42",
+    "A44",
+    "A45",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_091_A048_A045_A049_A047.mp4",
+   "actions": [
+    "A48",
+    "A45",
+    "A49",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_092_A044_A047_A041_A048.mp4",
+   "actions": [
+    "A44",
+    "A47",
+    "A41",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_093_A048_A047_A043_A042.mp4",
+   "actions": [
+    "A48",
+    "A47",
+    "A43",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_094_A048_A044_A043_A047.mp4",
+   "actions": [
+    "A48",
+    "A44",
+    "A43",
+    "A47"
+   ]
+  },
+  {
+   "video": "medical_095_A043_A045_A044_A048.mp4",
+   "actions": [
+    "A43",
+    "A45",
+    "A44",
+    "A48"
+   ]
+  },
+  {
+   "video": "medical_096_A045_A046_A044_A042.mp4",
+   "actions": [
+    "A45",
+    "A46",
+    "A44",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_097_A042_A049_A047_A043.mp4",
+   "actions": [
+    "A42",
+    "A49",
+    "A47",
+    "A43"
+   ]
+  },
+  {
+   "video": "medical_098_A047_A045_A046_A042.mp4",
+   "actions": [
+    "A47",
+    "A45",
+    "A46",
+    "A42"
+   ]
+  },
+  {
+   "video": "medical_099_A047_A044_A048_A041.mp4",
+   "actions": [
+    "A47",
+    "A44",
+    "A48",
+    "A41"
+   ]
+  },
+  {
+   "video": "medical_100_A041_A042_A043_A046.mp4",
+   "actions": [
+    "A41",
+    "A42",
+    "A43",
+    "A46"
+   ]
+  }
+ ]
+}

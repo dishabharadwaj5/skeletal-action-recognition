@@ -1,0 +1,7 @@
+torch>=2.1
+numpy>=1.24
+matplotlib            # plot_action_graph.py
+# optional:
+# gradio                    -> app.py (the web UI)
+# mediapipe opencv-python   -> predict_video.py --video / extract_mediapipe.py
+# google-genai              -> Gemini (llm_recognize.py, evaluate_llm.py, predict_video.py --llm gemini)
